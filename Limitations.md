@@ -1,0 +1,3 @@
+- Not true network MR
+- No recursion (i.e., loops do not occur)
+- Data is not entirely analysed since some edges are removed to avoid loops
