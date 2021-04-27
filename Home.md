@@ -1,1 +1,1 @@
-Welcome to the MR.js wiki!
+JavaScript package to analyse causal effect estimates using Network MR
