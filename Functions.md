@@ -5,10 +5,9 @@ Arguments and outputs given as Typescript type guard notation
 Identifies loops in network graphs. Deletes the last edge to break loops.
 Output = list of edges in data identified as the last edge in loops.
 
-### DFS = (G:jsnx.classes.DiGraph, root: string):
+### calculatePropagationPath = (G:jsnx.classes.DiGraph, root:Node):Paths
 Depth-First Search Traversal Variant
-`One step forward two steps back`
-============================
+'One step forward two steps back'
 Description: 
 nb.exhausted=resolved
 1. Get node n from queue 
@@ -18,3 +17,13 @@ nb.exhausted=resolved
 6. Continue until all nodes have been exhausted (predecessor nodes exhaustively searched)
 
 For comparison to BFS and DFS search methods see docs
+
+### propagate(graph, root, valueChange)
+Propagation MR
+
+Description
+This script is designed to calculate the propagating effects of 
+changing a precursor node's value by changing the successor node's
+value by the edge beta weight.
+
+For note on Javascript fuzzy number representation see docs
