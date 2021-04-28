@@ -7,8 +7,13 @@ All you require is a list of MR estimates (edges):
 }`
 
 # Conduct analysis
-### Format your data as a network graph object (G)
+### Format data as a network graph object (G)
 `formatData(exampleNodes, exampleEdges)`
+
+const loops = identifyAndRemoveLoops(testData, origin);
+const path = calculatePropagationPath(testData, origin);
+
+const propagationResults = propagate(path, origin, 1);
 
 # Optional features
 Optionally, you can provide additional information about the traits (nodes) in analysis.
