@@ -1,4 +1,4 @@
-- Not true network MR
+- Not true network MR and so overestimates effects
 - No recursion (i.e., loops do not occur)
 - Data is not entirely analysed since some edges are removed to avoid loops
 - cannot handle multiple edges between the same nodes (self-loops are removed as are duplicate edges)
